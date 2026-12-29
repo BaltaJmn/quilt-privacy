@@ -68,7 +68,7 @@
 <section id="en">
 
 <h1>Quilt Privacy Policy</h1>
-<p class="lede">Last updated: 28 December 2026</p>
+<p class="lede">Last updated: 29 December 2026</p>
 <p>Get Quilt on the <a href="https://apps.apple.com/app/apple-store/id6819302953?pt=129564006&amp;ct=web-home&amp;mt=8">App Store</a> or <a href="https://play.google.com/store/apps/details?id=com.baltajmn.habit&amp;referrer=utm_source%3Dquilt.baltajmn.dev%26utm_medium%3Dweb%26utm_campaign%3Dweb-home">Google Play</a>.</p>
 <p class="nav"><strong>English</strong> - <a href="#es">Español</a> - <a href="/terms.html">Terms of use</a> - <a href="/legal.html">Legal notice</a></p>
 
@@ -80,7 +80,8 @@
   AdMob, which receives some data from your device (see "Ads (free version)" below); Quilt Pro removes it.
   On iPhone, if you see ads, iOS asks whether Quilt may track you, and you can say no. Apart from the
   ads and shared habits, the only data that leaves your device is what is needed to know whether you
-  have bought Quilt Pro. We have no analytics of our own.</p>
+  have bought Quilt Pro, with a few anonymous counters (see "Purchases" below), which are all we measure
+  and, on Android, the notification token explained below.</p>
 </div>
 
 <h2>Who is responsible</h2>
@@ -106,7 +107,8 @@ share with friends (see below). Uninstalling the app deletes it from your phone.
 Connect only the day's total of what you choose (steps, exercise, sleep, water or mindful minutes), to
 tick that habit when you reach your goal. It is read only: Quilt writes nothing to Health, does not keep
 the figure (only the tick on the habit), and nothing it reads leaves your phone, is shared with anyone
-or is used for advertising. You can withdraw the permission at any time in iOS Settings or in Health
+or is used for advertising. If you also share that habit with friends, they see its tick like any other tick,
+never the figure. You can withdraw the permission at any time in iOS Settings or in Health
 Connect.</p>
 
 <h2>What leaves your device</h2>
@@ -121,20 +123,26 @@ receive your card details, billing address or any other payment information.</p>
 <p>To know whether a given installation has bought Quilt Pro, the app uses <strong>RevenueCat,
 Inc.</strong> as a processor. RevenueCat assigns each installation an anonymous identifier and stores,
 on our behalf, that identifier, the purchase history associated with it, and technical device
-identifiers. Because Quilt has no accounts, this identifier is not linked to your name, your email
-address or any profile. See
+identifiers. This identifier is never linked to your name, your email address or the
+optional account for sharing habits. See
 <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat’s privacy policy</a>.</p>
 <p>If you cancel a Quilt Pro subscription or trial, the next time you open the app it may show a small
 card once asking what was missing. Answering is optional. If you answer, the reason you tap, the
 note you choose to write (if any) and the app version are stored as attributes of that same anonymous
-RevenueCat identifier, and we use them only to improve Quilt. Closing the card sends nothing.</p>
+RevenueCat identifier, and we use them only to improve Quilt. Closing the card sends no answer.</p>
+<p>With that same anonymous identifier the app sends RevenueCat a few <strong>counters</strong>: how many
+times the Pro screen and the Pro suggestions were shown and closed, which part of the app opened it, the
+day an offer was shown or bought, in which version the rating was asked, and whether the card above was
+seen. They carry nothing from your habits, notes or history, and they are not used to track you or for
+advertising.</p>
 <p>RevenueCat processes data in the United States. Transfers outside the European Economic Area are
 covered by the European Commission’s Standard Contractual Clauses.</p>
 
 <h3>Sharing a habit with friends (optional account)</h3>
 <p>Everything above works without an account. Only sharing a habit with other people asks you to sign
 in, with <strong>Sign in with Apple</strong> or <strong>Google</strong>, and only when you open that part
-of the app. If you never do, nothing in this section applies to you.</p>
+of the app. If you never do, nothing in this section applies to you, except for the notification token on
+Android explained below.</p>
 <p>When you use it we store, on our server: the identifier and the email address that Apple or Google
 give us when you sign in (with Apple you may choose a private relay address), the <strong>name you
 choose to show</strong>, your friend code, your friends and the people you block, and the reports you
@@ -155,7 +163,9 @@ closed, we store a <strong>notification token</strong> for your phone with your 
 <strong>Google</strong> (Firebase Cloud Messaging, on Android) or <strong>Apple</strong> (Apple Push
 Notification service, on iPhone) to deliver each notification, together with its text, which includes the
 chosen name of the person and the name of the shared habit. The token is deleted when you sign out or
-delete your account. If you turn notifications off for Quilt, nothing is shown.</p>
+delete your account. If you turn notifications off for Quilt, nothing is shown. On Android, Google's
+notification software gets that token when the app starts, also without an account, so Google then knows an
+identifier of this installation; we receive it only once you sign in.</p>
 <p>You can change your name, leave a habit, remove people from a habit you started, block and unblock
 people, sign out and <strong>delete your account at any time from the app</strong> (Settings, Friends,
 Delete account; also at <a href="delete.html">quilt.baltajmn.dev/delete.html</a>). Deleting it removes
@@ -209,7 +219,8 @@ and Google's ads software in the free version, all described above; the ads soft
 collects for its own analytics and fraud prevention. We do not build profiles, we do not use
 remarketing, and apart from the ads and the services described above we do not share personal
 information with anyone. The app needs an internet connection only to check your purchase status, to
-load the ads in the free version and, if you use it, to share habits with friends.</p>
+send the counters above, to load the ads in the free version, on Android to get the notification
+token and, if you use it, to share habits with friends.</p>
 
 <h2>Permissions the app asks for</h2>
 <div class="wrap">
@@ -279,7 +290,8 @@ supervisory authority. In Spain, the
 <p>If you are a California resident: in the last twelve months we have collected the categories
 "identifiers" (an anonymous installation identifier and device identifiers; and, only if you share a
 habit with friends, your account identifier, email address and chosen name, and a notification token for
-your phone) and "commercial information" (your purchase history), plus, only if you share a habit, the
+your phone), "commercial information" (your purchase history) and "internet or other electronic activity"
+(the anonymous counters), plus, only if you share a habit, the
 content you choose to share (its name and the days you did it). The purpose is delivering the product you
 bought and, if you use it, shared habits.</p>
 <p>We have <strong>not</strong> sold personal information for money. In the free version, Google's ads
@@ -317,7 +329,7 @@ top. Material changes will also be described in the app’s release notes in the
 <section id="es" lang="es">
 
 <h1>Quilt, política de privacidad</h1>
-<p class="lede">Última actualización: 28 de diciembre de 2026</p>
+<p class="lede">Última actualización: 29 de diciembre de 2026</p>
 <p>Descarga Quilt en <a href="https://apps.apple.com/app/apple-store/id6819302953?pt=129564006&amp;ct=web-home&amp;mt=8">App Store</a> o <a href="https://play.google.com/store/apps/details?id=com.baltajmn.habit&amp;referrer=utm_source%3Dquilt.baltajmn.dev%26utm_medium%3Dweb%26utm_campaign%3Dweb-home">Google Play</a>.</p>
 <p class="nav"><a href="#en">English</a> - <strong>Español</strong> - <a href="/terms.html#es">Términos de uso</a> - <a href="/legal.html#es">Aviso legal</a></p>
 
@@ -329,7 +341,8 @@ top. Material changes will also be described in the app’s release notes in the
   AdMob, que recibe algunos datos de tu dispositivo (ver "Anuncios (versión gratis)" más abajo); Quilt
   Pro lo quita. En el iPhone, si ves anuncios, iOS te pregunta si Quilt puede seguirte, y puedes decir
   que no. Aparte de los anuncios y los hábitos compartidos, lo único que sale de tu móvil es lo
-  necesario para saber si has comprado Quilt Pro. No tenemos analítica propia.</p>
+  necesario para saber si has comprado Quilt Pro, con unos contadores anónimos (ver "Compras" más abajo), que
+  son lo único que medimos, y, en Android, el identificador de notificaciones que se explica más abajo.</p>
 </div>
 
 <h2>Quién es el responsable</h2>
@@ -357,7 +370,7 @@ compartes con amigos (ver abajo). Desinstalar la app lo borra de tu móvil.</p>
 total del día de lo que elijas (pasos, ejercicio, sueño, agua o minutos conscientes) para marcar ese
 hábito cuando llegas a tu meta. Es solo lectura: Quilt no escribe en Salud, no guarda la cifra (solo la
 marca del hábito) y nada de lo leído sale de tu teléfono ni se comparte con nadie ni se usa para
-publicidad. Puedes retirar el permiso cuando quieras en Ajustes de iOS o en Health Connect.</p>
+publicidad. Si además compartes ese hábito con amigos, ven su marca como cualquier otra, nunca la cifra. Puedes retirar el permiso cuando quieras en Ajustes de iOS o en Health Connect.</p>
 
 <h2>Lo que sí sale de tu dispositivo</h2>
 
@@ -371,16 +384,26 @@ dato de pago.</p>
 <p>Para saber si una instalación concreta ha comprado Quilt Pro, la app usa <strong>RevenueCat,
 Inc.</strong> como encargado del tratamiento. RevenueCat asigna a cada instalación un identificador
 anónimo y guarda, por cuenta nuestra, ese identificador, el historial de compras asociado e
-identificadores técnicos del dispositivo. Como Quilt no tiene cuentas, ese identificador no está
-vinculado a tu nombre, tu correo ni ningún perfil. Consulta la
+identificadores técnicos del dispositivo. Ese identificador nunca se vincula a tu
+nombre, tu correo ni la cuenta opcional para compartir hábitos. Consulta la
 <a href="https://www.revenuecat.com/privacy" rel="noopener">política de privacidad de RevenueCat</a>.</p>
+<p>Si cancelas una suscripción de Quilt Pro, la próxima vez que abras la app puede mostrar una sola vez una
+tarjeta que pregunta qué echaste en falta. Contestar es opcional. Si contestas, el motivo que tocas, la nota
+que decidas escribir (si la hay) y la versión de la app se guardan como atributos de ese mismo identificador
+anónimo de RevenueCat, y solo los usamos para mejorar Quilt. Cerrar la tarjeta no envía ninguna respuesta.</p>
+<p>Con ese mismo identificador anónimo la app manda a RevenueCat unos <strong>contadores</strong>: cuántas
+veces se mostraron y se cerraron la pantalla de Pro y las sugerencias de Pro, qué parte de la app la abrió,
+el día en que se mostró o se compró una oferta, en qué versión se pidió la valoración y si se vio la
+tarjeta de arriba. No llevan nada de tus hábitos, notas ni historial, y no se usan para seguirte ni para
+publicidad.</p>
 <p>RevenueCat trata los datos en Estados Unidos. Las transferencias fuera del Espacio Económico
 Europeo están amparadas por las Cláusulas Contractuales Tipo de la Comisión Europea.</p>
 
 <h3>Compartir un hábito con amigos (cuenta opcional)</h3>
 <p>Todo lo anterior funciona sin cuenta. Solo compartir un hábito con otras personas te pide iniciar
 sesión, con <strong>Iniciar sesión con Apple</strong> o <strong>Google</strong>, y solo cuando abres esa
-parte de la app. Si no lo haces nunca, nada de esta sección te afecta.</p>
+parte de la app. Si no lo haces nunca, nada de esta sección te afecta, salvo el identificador de
+notificaciones en Android que se explica más abajo.</p>
 <p>Cuando lo usas guardamos en nuestro servidor: el identificador y el correo electrónico que Apple o
 Google nos dan al iniciar sesión (con Apple puedes elegir una dirección de reenvío privada), el
 <strong>nombre que eliges mostrar</strong>, tu código de amistad, tus amigos y las personas que bloqueas,
@@ -402,7 +425,9 @@ cerrada, guardamos con tu cuenta un <strong>identificador de notificaciones</str
 entrega a <strong>Google</strong> (Firebase Cloud Messaging, en Android) o a <strong>Apple</strong>
 (servicio de notificaciones push de Apple, en iPhone) para hacer llegar cada aviso, junto con su texto,
 que incluye el nombre elegido de la persona y el nombre del hábito compartido. El identificador se borra
-al cerrar sesión o al borrar tu cuenta. Si desactivas las notificaciones de Quilt, no se muestra nada.</p>
+al cerrar sesión o al borrar tu cuenta. Si desactivas las notificaciones de Quilt, no se muestra nada. En Android, el software
+de notificaciones de Google pide ese identificador al abrir la app, también sin cuenta, así que Google conoce
+un identificador de esta instalación; nosotros solo lo recibimos cuando inicias sesión.</p>
 <p>Puedes cambiar tu nombre, salir de un hábito, quitar a personas de un hábito que empezaste, bloquear y
 desbloquear, cerrar sesión y <strong>borrar tu cuenta cuando quieras desde la app</strong> (Ajustes,
 Amigos, Borrar cuenta; también en <a href="delete.html">quilt.baltajmn.dev/delete.html</a>). Al borrarla
@@ -462,8 +487,8 @@ el software de anuncios de Google en la versión gratis, todo descrito arriba; e
 lo que recoge para su propia analítica y para prevenir el fraude. No elaboramos perfiles, no usamos
 remarketing y, salvo por los anuncios y los servicios descritos arriba, no compartimos información
 personal con nadie. La app necesita conexión a internet únicamente para comprobar el estado de tu
-compra, para cargar los anuncios de la versión gratis y, si lo usas, para compartir hábitos con
-amigos.</p>
+compra, para enviar los contadores de arriba, para cargar los anuncios de la versión gratis, en
+Android para pedir el identificador de notificaciones y, si lo usas, para compartir hábitos con amigos.</p>
 
 <h2>Permisos que pide la app</h2>
 <div class="wrap">
@@ -533,7 +558,8 @@ ante tu autoridad de control; en España, la
 <p>Si resides en California: en los últimos doce meses hemos recogido las categorías
 «identificadores» (un identificador anónimo de instalación e identificadores de dispositivo; y, solo si
 compartes un hábito con amigos, el identificador de tu cuenta, tu correo electrónico, tu nombre elegido y
-un identificador de notificaciones de tu móvil) e «información comercial» (tu historial de compras), más,
+un identificador de notificaciones de tu móvil), «información comercial» (tu historial de compras) y
+«actividad en internet u otras redes» (los contadores anónimos), más,
 solo si compartes un hábito, el contenido que eliges compartir (su nombre y los días que lo hiciste). La
 finalidad es entregarte el producto que compraste y, si lo usas, los hábitos compartidos.</p>
 <p><strong>No</strong> hemos vendido información personal a cambio de dinero. En la versión gratis, el
